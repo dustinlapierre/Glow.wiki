@@ -1,5 +1,3 @@
-<h1>Setup</h1>
-
 <h2>How do I add Glow to my project?</h2>
 <p> Download the <a href = "https://github.com/dustinlapierre/Glow/releases/tag/1.0.0">.yymps</a> and drag it into your project window. Add the Glow folder, and optionally the Example folder if you want the test room.
 
